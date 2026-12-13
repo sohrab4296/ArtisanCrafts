@@ -1,1 +1,19 @@
 
+
+flowchart TD
+ A([Start]) --> B[Home Page]
+ B --> C{Choose action}
+ C --> D[Search or Browse Categories]
+ D --> E[Product Listing]
+ E --> F[Apply Filters]
+ F --> G[Product Details]
+ G --> H[Read Reviews]
+ G --> I[View Artisan Profile]
+ H --> J[Add to Cart]
+ I --> J
+ J --> K[Shopping Cart]
+ K --> L[Checkout]
+ L --> M[Enter Delivery Details]
+ M --> N[Review Order]
+ N --> O[Place Order]
+ O --> P[Order Confirmation]
