@@ -1,1 +1,22 @@
 
+ArtisanCrafts – Feature Prioritization Matrix
+Feature	User Value	Business Value	Priority
+Product search	High	High	Must-Have
+Product categories	High	High	Must-Have
+Product filtering	High	High	Must-Have
+Product photographs	High	High	Must-Have
+Product descriptions	High	High	Must-Have
+Shopping cart	High	High	Must-Have
+Checkout	High	High	Must-Have
+Customer reviews	High	High	Should-Have
+Artisan profiles	High	High	Should-Have
+Wishlist	Medium	Medium	Nice-to-Have
+Personalized recommendations	Medium	Medium	Future
+Social sharing	Low	Medium	Future
+Prioritization Rationale
+
+Must-have features support the essential shopping journey. Should-have features improve trust and purchasing confidence. Nice-to-have and future features can be introduced after the core experience has been validated.
+
+MVP Recommendation
+
+Prioritize search, categories, filters, product details, artisan information, cart and checkout.
